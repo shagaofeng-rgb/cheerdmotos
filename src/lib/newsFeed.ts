@@ -3,6 +3,7 @@ import {getContentIndexingDecision} from '@/lib/contentIndexing';
 import {getNewsArticle as getLegacyNewsArticle, type NewsArticle} from '@/lib/news';
 import {newsDisplayImagePool, resolveNewsDisplayImage} from '@/lib/newsImage';
 import {siteUrl} from '@/lib/site';
+import {industryEditions} from './industryEditions';
 
 function slugify(value: string) {
   return value.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -110,9 +111,11 @@ function diversifyArticleImages(articles: NewsArticle[]) {
 
 export const getAllNewsArticles = cache(async () => {
   const adminPosts = await listAdminPosts('news');
+  const storeSlugs = new Set(adminPosts.map(post => post.slug));
   return adminPosts
     .filter((post) => isPostPublic(post))
     .map(postToArticle)
+    .concat(industryEditions.filter(item => !storeSlugs.has(item.slug)))
     .sort((a, b) => b.date.localeCompare(a.date) || b.updatedAt.localeCompare(a.updatedAt));
 });
 
