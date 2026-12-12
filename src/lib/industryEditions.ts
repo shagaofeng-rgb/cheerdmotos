@@ -53,7 +53,7 @@ export const industryEditions: NewsArticle[] = [
         "heading": "What should a dealer check before promising a demo?",
         "paragraphs": [
           "Start with the venue’s own acceptance process. Ask who reviews electric motorcycle bookings, which documents that person needs and when the review closes. A slot in a booking calendar can precede technical acceptance by several days. Record the date of the review separately from the date proposed for the ride, so a customer can see which part of the arrangement remains provisional.",
-          "For the [product], we would give the reviewer the current specification for the offered version, the applicable manufacturer documents and a point of contact for unresolved questions. Ask which documents need to be available in the local language. A distributor handling several versions should check the paperwork against the unit allocated to the booking before it leaves the dealership. If the allocated unit changes, the venue should have a chance to review the change."
+          "For the XCEED electric dirt bike, we would give the reviewer the current specification for the offered version, the applicable manufacturer documents and a point of contact for unresolved questions. Ask which documents need to be available in the local language. A distributor handling several versions should check the paperwork against the unit allocated to the booking before it leaves the dealership. If the allocated unit changes, the venue should have a chance to review the change."
         ]
       },
       {
