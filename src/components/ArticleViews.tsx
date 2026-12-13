@@ -96,6 +96,7 @@ export async function ArticleDetailView({article, basePath, type, activeSection}
       <div className="pane">
         {mode === 'overview' && <div className="longcopy">
           {article.keyTakeaways.length > 0 && <aside className="panel"><h3>Key takeaways</h3><p>{article.keyTakeaways.join(' ')}</p></aside>}
+          {article.slug === 'electric-dirt-bike-session-time' && <p><a className="inline" href={safeSource}>Enduro21 · 6 December 2026</a> · <Link className="inline" href="/products/xceed-electric-dirt-bike">XCEED electric dirt bike</Link></p>}
           {article.slug === 'electric-dirt-bike-event-documentation' && <p><a className="inline" href={safeSource}>FIM report · 18 November 2026</a> · <Link className="inline" href="/products/xceed-electric-dirt-bike">XCEED electric dirt bike</Link></p>}
           {article.body.map(({heading, paragraphs}, index) => index === 0
             ? <section key={index}><h3>{heading}</h3>{paragraphs.map((paragraph, i) => <p key={i}>{paragraph}</p>)}</section>

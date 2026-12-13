@@ -1,6 +1,96 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-dirt-bike-session-time",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "title": "How long is a riding session? A better electric dirt bike enquiry",
+    "excerpt": "Give an electric dirt bike dealer two times for a club outing. How long is the rider actually moving, and how long does the whole visit take?",
+    "hero": "/editorial/electric-dirt-bike-session-time.webp",
+    "heroAlt": "Electric dirt bike on a stand beside a spare tyre at an empty practice circuit",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-session-time.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-session-time.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-13"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Club riding"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "Enduro21",
+        "title": "SuperEnduro Poland 2027: Billy Bolt opens the season with a victory in Gliwice",
+        "url": "https://enduro21.com/en/news/superenduro-poland-2027-billy-bolt-opens-the-season-with-a-victory-in-gliwice",
+        "publishedDate": "2026-12-06",
+        "accessedDate": "2026-12-13",
+        "note": "Report on the Gliwice season opener."
+      }
+    ],
+    "keyTakeaways": [
+      "Compare the full length of a club session with the riding time inside it.",
+      "Ask the dealer to identify the test conditions behind any runtime figure."
+    ],
+    "body": [
+      {
+        "heading": "The opening round in Poland",
+        "paragraphs": [
+          "Enduro21 reported that Billy Bolt won the opening round of the 2026/27 FIM SuperEnduro season in Gliwice, Poland. Its account of the first race also describes Eddie Karlsson taking the early lead on a Stark Future machine. For COWIN, the useful question from a race report is what happens between the short periods of riding that a spectator sees."
+        ]
+      },
+      {
+        "heading": "What does a two-hour club booking include?",
+        "paragraphs": [
+          "Consider a fictional club morning. A rider is at the venue for two hours and takes part in four twelve-minute riding blocks. That adds up to 48 minutes on the course. The remaining 72 minutes include time spent waiting for a group, talking with a coach and preparing for the next block.",
+          "A rider who asks for two hours of continuous use is describing a different requirement. A rider who asks only about twelve minutes leaves out the repeated sessions. Neither figure on its own tells a dealer enough to make a meaningful comparison. The useful description is four blocks in a two-hour window, with an account of the conditions during each one."
+        ]
+      },
+      {
+        "heading": "Which details make a runtime estimate useful?",
+        "paragraphs": [
+          "When discussing the XCEED electric dirt bike, we would ask the dealer for the conditions behind a quoted runtime. Record which version was evaluated, the riding surface, the rider and equipment load, the pace and how the start and end of the observation were defined. A measured interval should be distinguishable from an estimate based on another model.",
+          "Ask whether the quoted figure refers to moving time or elapsed time. If the supplier cannot identify which clock was used, leave that field open in the comparison. A longer number with an uncertain definition offers little help when the club needs to plan its bookings."
+        ]
+      },
+      {
+        "heading": "A comparison sheet for two very different Saturdays",
+        "paragraphs": [
+          "Imagine the same rider returning to the same venue a week later. The first Saturday consisted of four coached blocks on a compact course. The second is an open practice morning with longer periods of riding and fewer group changes. Both tickets give access to the venue for two hours. They are different use cases for the dealer.",
+          "Give each outing its own row. In the first, put 120 minutes under venue access, 48 under planned moving time and four under blocks. For the second, write down what the rider actually intends to do. If the organiser has yet to publish a schedule, leave the moving-time field open. Copying the first day into the second row makes a quotation look more complete at the expense of accuracy."
+        ]
+      },
+      {
+        "heading": "How to read a dealer’s demonstration record",
+        "paragraphs": [
+          "A demonstration sheet might show that a bike was signed out at ten and returned at eleven. That establishes an hour in the customer’s possession. It says little about how long the machine was moving. A short explanation of the route and stops makes the record much more useful to the next customer.",
+          "Ask how many observations support a quoted figure. One controlled demonstration can be informative if its conditions are clearly stated. Several observations may show a wider spread. If the dealer provides a range, keep the conditions attached to each end of it. A club cannot assume that the longest observation will apply to its busiest session.",
+          "The comparison should also identify which information came from the manufacturer, which came from the dealer and which was supplied by the rider. That distinction matters when someone revisits the quotation after the venue changes its timetable. It gives the buyer a named source to check before changing the order."
+        ]
+      },
+      {
+        "heading": "What the race report leaves open",
+        "paragraphs": [
+          "A race report is a good record of a sporting result. It cannot establish how a different motorcycle will perform on a club practice day. The machines, riders, course and support arrangements all differ. The result in Poland gives us a starting point for discussing the pattern of a session and supplies no performance data for the XCEED.",
+          "A useful final enquiry can be quite short. Describe the intended venue, the number and duration of riding blocks, the expected gaps and the rider’s experience. Attach the club timetable if one exists. Ask which parts of the proposed use the available evidence covers and what remains to be confirmed with the organiser.",
+          "COWIN has no stated role in the championship event. Any eligibility decision belongs to the relevant organiser. A dealer should keep that question separate from the conversation about runtime and availability."
+        ]
+      }
+    ],
+    "productFit": "Ask for XCEED documentation matching the version available in your market.",
+    "sourceName": "Enduro21",
+    "sourceUrl": "https://enduro21.com/en/news/superenduro-poland-2027-billy-bolt-opens-the-season-with-a-victory-in-gliwice",
+    "sourcePublishedAt": "2026-12-06",
+    "originalTitle": "SuperEnduro Poland 2027: Billy Bolt opens the season with a victory in Gliwice",
+    "sourceFetchedAt": "2026-12-13",
+    "productSlugs": [
+      "xceed-electric-dirt-bike"
+    ]
+  },
+  {
     "slug": "electric-dirt-bike-event-documentation",
     "date": "2026-12-12",
     "updatedAt": "2026-12-12",
