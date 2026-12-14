@@ -1,6 +1,98 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-dirt-bike-dealer-spares-order",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "title": "Which electric dirt bike spares should a dealer order first?",
+    "excerpt": "Before ordering a first batch of electric dirt bikes, ask the parts desk to price one realistic repair and confirm the exact parts it can supply.",
+    "hero": "/editorial/electric-dirt-bike-dealer-spares-order.webp",
+    "heroAlt": "Electric dirt bike in a service workshop with grips, a lever and a spare mudguard on the bench",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-dealer-spares-order.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-dealer-spares-order.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-14"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "LEMOB News",
+        "title": "Grupo MXF Brings Rerode’s Electric Dirt Bikes to Brazil Ahead of 2027 Market Entry",
+        "url": "https://lemob-news.com/grupo-mxf-brings-rerodes-electric-dirt-bikes-to-brazil-ahead-of-2027-market-entry/",
+        "publishedDate": "2026-12-11",
+        "accessedDate": "2026-12-14",
+        "note": "Plans for Rerode distribution in Brazil."
+      }
+    ],
+    "keyTakeaways": [
+      "Check part numbers against the exact model revision.",
+      "Compare replenishment times and landed costs by part."
+    ],
+    "body": [
+      {
+        "heading": "A new line-up in Brazil",
+        "paragraphs": [
+          "LEMOB News reported that Grupo MXF plans to bring four Rerode electric dirt bike models to Brazil for a 2027 market entry. A multi-model launch poses a question for any dealer preparing a showroom. How much of the first order should be set aside for parts?"
+        ]
+      },
+      {
+        "heading": "Start with one realistic customer request",
+        "paragraphs": [
+          "Imagine a customer sending a photograph of a damaged lever on Monday morning. The showroom can identify the bike by colour. The parts desk needs the version, the side and the matching reference. Ask a colleague to find all three using only the records that would travel with the first shipment.",
+          "Time the exercise until someone can offer a price and a credible delivery window. If the trail ends at a catalogue picture, the immediate priority is a better parts list. Ordering ten pieces that look right only multiplies the uncertainty."
+        ]
+      },
+      {
+        "heading": "Build the order around the version you will sell",
+        "paragraphs": [
+          "For a COWIN XCEED electric dirt bike enquiry, send the proposed order quantity and the exact version quoted for your market. Request the corresponding parts diagram, revision date and orderable references. Our example concerns dealer planning and is independent of the Brazilian distribution announcement.",
+          "Put the supplied accessories in a separate column from the spares available for purchase. A line on an illustration might show a component that the supplier sells only as part of a larger assembly. Confirm the smallest unit that can actually be invoiced."
+        ]
+      },
+      {
+        "heading": "How much stock can the models really share?",
+        "paragraphs": [
+          "Lay out the model names across the top of a sheet and the part references down the side. A shared reference can justify one stock location serving several bikes. An empty cell means the fit still needs checking. Do not fill it because two catalogue drawings look alike.",
+          "Suppose a dealer has six bikes in one version and four in another. The supplier confirms one common grip reference and two distinct lever references. The parts desk now has three order lines to consider. A blanket instruction to buy a kit for every model would have concealed the common item and left the quantities to chance.",
+          "Keep a note of the production period covered by each reference. When a second shipment arrives, compare it with the first before merging inventory records. A revised part number is a reason to ask whether the old item still fits the incoming bikes."
+        ]
+      },
+      {
+        "heading": "Put a price on the second shipment",
+        "paragraphs": [
+          "Ask for two freight quotations for the same sample basket. One should travel with the motorcycles. The other should travel on its own on an ordinary replenishment order. Include packing, minimum order quantities and the fees that apply to each route. Divide by the number of usable pieces that would reach the counter.",
+          "A purely illustrative example shows the effect. Ten pieces at eight dollars each with twenty dollars of additional freight would cost ten dollars apiece before taxes and local charges. A single piece at the same unit price with twenty dollars of separate freight would cost twenty-eight dollars. That difference is worth recording beside the expected number of requests.",
+          "There is still a cost to buying early. A part unique to a slow-selling version can sit on a shelf long after the first season ends. Ask whether unopened items can be returned and record the deadline alongside the purchasing decision.",
+          "Finally, ask when the supplier starts the delivery clock. A promise of five working days from dispatch can still leave the buyer waiting for the next production batch. Record the expected date of release separately from the carrier’s transit estimate, and give customers a collection date only after both are known."
+        ]
+      },
+      {
+        "heading": "Use the first month to revise the list",
+        "paragraphs": [
+          "Give the counter team a short log with the date, model revision, part requested and final outcome. Include enquiries that resulted in no sale. A shop recording invoices alone will never see the customer who went elsewhere because the replacement would take too long.",
+          "At the end of the month, group the entries by bike and request so that a follow-up message does not become another apparent failure. Separate warranty enquiries from ordinary retail orders. Then compare the actual time from order to receipt with the time promised in the original quotation.",
+          "The next purchase order can reflect observed demand. A frequent request with a long replenishment interval deserves attention even when the part is inexpensive. Where a single rare request took days to identify, a corrected drawing may be a better investment than another box on the shelf."
+        ]
+      }
+    ],
+    "productFit": "Ask for XCEED documentation matching the version available in your market.",
+    "sourceName": "LEMOB News",
+    "sourceUrl": "https://lemob-news.com/grupo-mxf-brings-rerodes-electric-dirt-bikes-to-brazil-ahead-of-2027-market-entry/",
+    "sourcePublishedAt": "2026-12-11",
+    "originalTitle": "Grupo MXF Brings Rerode’s Electric Dirt Bikes to Brazil Ahead of 2027 Market Entry",
+    "sourceFetchedAt": "2026-12-14",
+    "productSlugs": [
+      "xceed-electric-dirt-bike"
+    ]
+  },
+  {
     "slug": "electric-dirt-bike-session-time",
     "date": "2026-12-13",
     "updatedAt": "2026-12-13",
