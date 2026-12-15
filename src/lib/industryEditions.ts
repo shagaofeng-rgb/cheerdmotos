@@ -1,6 +1,98 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-dirt-bike-assembly-delivered-cost",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "title": "Electric dirt bike quotes from crate to showroom",
+    "excerpt": "A dealer comparing electric dirt bike quotes needs a common finish line. Price each option through to a documented, ready-for-handover motorcycle.",
+    "hero": "/editorial/electric-dirt-bike-assembly-delivered-cost.webp",
+    "heroAlt": "Black electric dirt bike beside an open shipping crate in a dealer receiving area",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-assembly-delivered-cost.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-assembly-delivered-cost.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-15"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "BikeWale",
+        "title": "Tromox MC10 Electric Dirt Bike Launched in India at Rs. 2.50 Lakh",
+        "url": "https://www.bikewale.com/news/tromox-mc10-electric-dirt-bike-launched-in-india-at-rs-250-lakh/",
+        "publishedDate": "2026-12-14",
+        "accessedDate": "2026-12-15",
+        "note": "Assembly of the MC10 in Kolhapur, India."
+      }
+    ],
+    "keyTakeaways": [
+      "Price each bike at the point of dealer handover.",
+      "Separate one-off setup costs from recurring charges."
+    ],
+    "body": [
+      {
+        "heading": "Local assembly in India",
+        "paragraphs": [
+          "BikeWale reported that Motohaus is bringing the Tromox MC10 to India as a completely knocked down kit and assembling it in Kolhapur. That detail changes how a distributor should read a vehicle price. Work completed in one factory can appear on a local invoice in another supply arrangement."
+        ]
+      },
+      {
+        "heading": "What exactly arrives at the warehouse?",
+        "paragraphs": [
+          "A photograph of a complete motorcycle tells the buyer very little about its condition on arrival. Ask for the packing specification for the quoted version. It should identify what arrives on the bike, what travels in a separate carton and what the local business has agreed to provide.",
+          "A dealer who expects to unpack a finished unit may have booked a loading bay for an hour. A distributor receiving components might need a contracted assembly facility, inspection records and space to hold units pending release. Those businesses are buying different services even if both offers show the same model name."
+        ]
+      },
+      {
+        "heading": "Put a delivery point on the quote",
+        "paragraphs": [
+          "For a COWIN XTREME 96V electric dirt bike enquiry, specify the quantity, destination and condition required at handover. Ask which packing state is actually available for that market. The arrangement reported in India concerns another manufacturer and gives no indication that XTREME is offered as a kit.",
+          "Have each bidder mark the point where its quoted work ends. Then give a local service provider the same specification to price the remaining work. A line marked “included” is useful only when both sides can describe the task and the document that closes it."
+        ]
+      },
+      {
+        "heading": "Spread setup costs over the first shipment",
+        "paragraphs": [
+          "Imagine two hypothetical offers in the same currency. Both cover 12 motorcycles delivered to the same warehouse. The first costs 3,000 per unit and still needs 80 per unit in local services. The second costs 2,800 per unit and needs 190 per unit locally. The second supplier also requires a one-time setup charge of 1,800. These figures are examples for a worksheet and have no connection with advertised vehicle prices.",
+          "On the first shipment the setup charge adds 150 to each unit. The second offer now comes to 3,140 per motorcycle, compared with 3,080 for the first. A buyer who looked only at the warehouse price would have expected a saving of 200 per bike.",
+          "For a repeat shipment with no further setup charge, the second figure falls to 2,990. Confirm that the fee genuinely ends after the first order. A change of model revision, service partner or destination might trigger another charge.",
+          "At those illustrative rates the recurring saving is 90 per bike. Twenty motorcycles would recover the initial 1,800 charge. A dealer expecting to sell only twelve should keep the full fee in the first comparison."
+        ]
+      },
+      {
+        "heading": "What if only part of the shipment is released?",
+        "paragraphs": [
+          "Suppose ten motorcycles in that first batch clear the agreed review on Friday. Two are waiting for documents. The company owns twelve units, but the sales team has ten it can release. Enter both quantities in the receiving record. The two pending units have a cost and a location even if they have no confirmed handover date.",
+          "Keep an exception log for the affected units. Give each entry a vehicle reference, a named party responsible for the next document and a date for review. If the extra cost is storage, record the daily amount. If it is another visit by the service provider, ask whether the call-out covers both motorcycles.",
+          "That distinction helps when estimating the second order. A document delay affecting one shipment may be temporary. A recurring visit caused by the normal packaging arrangement belongs in the standard cost per bike."
+        ]
+      },
+      {
+        "heading": "Compare the evidence that reaches the dealer",
+        "paragraphs": [
+          "Before committing to a volume order, ask for a sample packing list and the form used to release a completed unit. Have the receiving team follow one identifier from the carton to the handover record. Ask who resolves a mismatch and which team pays for any additional handling. Sensitive customer information has no place in a sample file.",
+          "Check the written warranty terms for the proposed channel. A local partner may perform a service while another company decides claims. The dealer needs to know where to send evidence and how labour is handled. Record any remaining uncertainty alongside the price.",
+          "We would keep two totals on the final comparison sheet. One covers the first shipment through handover. The other describes the expected repeat order at the same quantity. Beside each total, add the time between warehouse arrival and release. That is the point when a quoted saving can be weighed against the dealer’s actual delivery commitments."
+        ]
+      }
+    ],
+    "productFit": "Ask for the XTREME packing state and the proposed delivery point.",
+    "sourceName": "BikeWale",
+    "sourceUrl": "https://www.bikewale.com/news/tromox-mc10-electric-dirt-bike-launched-in-india-at-rs-250-lakh/",
+    "sourcePublishedAt": "2026-12-14",
+    "originalTitle": "Tromox MC10 Electric Dirt Bike Launched in India at Rs. 2.50 Lakh",
+    "sourceFetchedAt": "2026-12-15",
+    "productSlugs": [
+      "cheerdmoto-performance-96v-electric-dirtbike-xtreme"
+    ]
+  },
+  {
     "slug": "electric-dirt-bike-dealer-spares-order",
     "date": "2026-12-14",
     "updatedAt": "2026-12-14",
