@@ -1,6 +1,98 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-dirt-bike-road-review-wheel-spec",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "title": "What can a supermoto review tell an electric dirt bike buyer?",
+    "excerpt": "An electric supermoto on road tyres answers different riding questions from a dirt bike on loose ground. Check which bike the reviewer actually rode.",
+    "hero": "/editorial/electric-dirt-bike-road-review-wheel-spec.webp",
+    "heroAlt": "Black electric dirt bike with a knobby front tyre beside a separate road tyre in a showroom",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-road-review-wheel-spec.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-road-review-wheel-spec.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-16"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "Cycle News",
+        "title": "2026 Stark Varg SM Alpha Review - Cycle News",
+        "url": "https://www.cyclenews.com/2026/12/article/2026-stark-varg-sm-alpha-review/",
+        "publishedDate": "2026-12-11",
+        "accessedDate": "2026-12-16",
+        "note": "Cycle News review of the road-going Stark Varg SM Alpha."
+      }
+    ],
+    "keyTakeaways": [
+      "Identify the wheels and tyres fitted to the review bike.",
+      "Check that the photographs and specifications describe the quoted version."
+    ],
+    "body": [
+      {
+        "heading": "A road test on 17-inch wheels",
+        "paragraphs": [
+          "Rennie Scaysbrook’s Cycle News review of the 2026 Stark Varg SM Alpha describes a supermoto with 17-inch wheels front and rear and road tyres. Those details matter as much as the motor specification when a customer brings the review into a dirt bike showroom."
+        ]
+      },
+      {
+        "heading": "What did the rider notice in the corner?",
+        "paragraphs": [
+          "A rider might point to a photograph and ask whether another electric bike will feel as quick to turn. Before answering, we would look at the surface under the tyres. A corner on sealed asphalt gives the reviewer very different information from a turn on a loose trail.",
+          "The useful part of the question is what the customer noticed. If it was the effort needed to change direction, a dealer can look for a ride report that discusses that particular movement on the kind of ground the customer uses."
+        ]
+      },
+      {
+        "heading": "What we would put on the quote",
+        "paragraphs": [
+          "For an XCEED electric dirt bike enquiry, we would put the exact model and the quoted front and rear wheel and tyre sizes beside a photo of that version. Mark any accessory shown in the picture that the customer would have to buy separately.",
+          "The road test describes the SM Alpha. It tells us little about how the XCEED behaves on pavement and establishes nothing about its eligibility for road use."
+        ]
+      },
+      {
+        "heading": "A showroom photo can hide a different wheel set",
+        "paragraphs": [
+          "Suppose a distributor sends two photographs of the same colour bike. In the studio shot the side of the front tyre is in shadow. In the warehouse shot the tread is visible, but the sales sheet gives only one wheel size. Which picture matches the batch ready for delivery?",
+          "Ask for a side view of the actual version and a legible view of the tyre markings at each end. Include the stock code in the reply. A dealer can then file both images against that code, so a second salesperson can answer the same question a week later without searching through an old message thread.",
+          "A customer who returns months later for a replacement tyre may remember the colour and purchase date more readily than the version name. The record from the day of sale gives the parts team somewhere to start, subject to checking what is fitted now."
+        ]
+      },
+      {
+        "heading": "What was on the scale?",
+        "paragraphs": [
+          "Weight is easy to copy from a review into a comparison sheet. It gets harder to interpret when one entry is the weight of a complete bike and the other is a freight figure from a packing list. The crate, charger and loose accessories may all be travelling on the same pallet.",
+          "For a customer who has to wheel a bike through a narrow storage area, we would ask for the weight of the bike as delivered for riding, with the specified battery fitted. For a dealer booking a shipment, the gross packed weight and dimensions belong on a different line.",
+          "When a seller gives only a bare number, leave the comparison open until the seller identifies what was weighed. Subtracting a battery figure found in a separate brochure is a poor way to fill the gap. The battery may belong to another configuration, and the two figures may have been recorded on different terms.",
+          "Consider a dealer comparing two freight quotes for the same bike. One includes a spare battery packed in a second carton. The other covers the bike and its standard equipment only. A difference in gross weight would make sense in that comparison. It would tell the buyer nothing about how heavy the bike feels when rolling it backwards out of a shed."
+        ]
+      },
+      {
+        "heading": "How to answer a question about road use",
+        "paragraphs": [
+          "A rider reading about a road-going supermoto might plan to cross a short stretch of public road between a garage and a trail. That short stretch can decide whether a particular purchase makes sense. Start by asking the customer where the bike will be used and which market the bike is being supplied for.",
+          "Even if the photographs show lights, the buyer needs documentation covering the intended use of that exact model in the relevant market. A review of another machine cannot supply that evidence. Leave any unresolved eligibility question in writing for the seller and the appropriate local authority.",
+          "Back at the counter, the customer may have just one question left. Has anyone tried the quoted version on the loose ground they ride at home? A dealer who has only the supermoto review can answer honestly, set the two specifications side by side and offer to look for a test on a comparable trail."
+        ]
+      }
+    ],
+    "productFit": "Ask for the wheel and tyre specifications of the quoted XCEED.",
+    "sourceName": "Cycle News",
+    "sourceUrl": "https://www.cyclenews.com/2026/12/article/2026-stark-varg-sm-alpha-review/",
+    "sourcePublishedAt": "2026-12-11",
+    "originalTitle": "2026 Stark Varg SM Alpha Review - Cycle News",
+    "sourceFetchedAt": "2026-12-16",
+    "productSlugs": [
+      "xceed-electric-dirt-bike"
+    ]
+  },
+  {
     "slug": "electric-dirt-bike-assembly-delivered-cost",
     "date": "2026-12-15",
     "updatedAt": "2026-12-15",
