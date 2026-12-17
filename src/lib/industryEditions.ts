@@ -1,6 +1,103 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "xtrem-xtreme-electric-dirt-bike-model-names",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "title": "Sherco XTREM or COWIN XTREME? One letter changes the order",
+    "excerpt": "Sherco’s XTREM 20 and 24 are youth models. COWIN spells XTREME with a final E. A dealer quoting a bike needs the brand, full name and stock code together.",
+    "hero": "/editorial/xtrem-xtreme-electric-dirt-bike-model-names.webp",
+    "heroAlt": "A small red electric dirt bike and a larger dark bike side by side on a showroom floor",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/xtrem-xtreme-electric-dirt-bike-model-names.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/xtrem-xtreme-electric-dirt-bike-model-names.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-17"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "JUST BIKES",
+        "title": "Sherco’s new ‘XTREM’ youth electric bikes arrive",
+        "url": "https://www.justbikes.com.au/news-and-reviews/sherco-s-new-xtrem-youth-electric-bikes-arrive/1108340",
+        "publishedDate": "2026-12-16",
+        "accessedDate": "2026-12-17",
+        "note": "Australian introduction of the Sherco XTREM 20 and XTREM 24."
+      }
+    ],
+    "keyTakeaways": [
+      "Keep the manufacturer and full model name together.",
+      "Match the stock code on the quote to the bike in the photograph."
+    ],
+    "body": [
+      {
+        "heading": "The two new Sherco models",
+        "paragraphs": [
+          "On December 16, JUST BIKES reported that Sherco Australia had introduced the electric XTREM 20 and XTREM 24 for young riders. The article describes the two models and their place in Sherco’s youth range."
+        ]
+      },
+      {
+        "heading": "The letter a search box can drop",
+        "paragraphs": [
+          "A customer sends a dealer a screenshot headed “XTREM” and asks for a price. Someone types the name from memory, adds an E and forwards the first result. The reply can now point to a different manufacturer and a very different bike.",
+          "A quick look at the original link would catch the mistake. It is harder to see once the dealer copies the price and photo into a quote and the link disappears."
+        ]
+      },
+      {
+        "heading": "How we would write the model line",
+        "paragraphs": [
+          "Our catalogue lists the COWIN XTREME 96V electric dirt bike. Both the final E and the voltage help a dealer find the right record. Neither detail establishes that this bike is a substitute for the youth models in the Australian report.",
+          "A dealer answering the original enquiry should ask which manufacturer the customer meant before discussing a price. If the customer wants the Sherco product, the COWIN listing cannot answer that request."
+        ]
+      },
+      {
+        "heading": "Read the numbers in the manufacturer’s own table",
+        "paragraphs": [
+          "A buyer asking for “the 24” has given the shop a useful clue. In the Australian article, 24 is part of the Sherco model name. On a COWIN quotation, the number followed by V identifies a voltage. Sorting the two records by the largest number in the title would tell the shopper nothing useful about fit.",
+          "Keep the name intact in the order system. If a customer wants dimensions, open a separate field for each measurement and include its unit. A seat height in millimetres belongs alongside a description of how it was measured. A bare number copied from a headline belongs in the search notes until the dealer can identify it."
+        ]
+      },
+      {
+        "heading": "When the customer brings a photograph",
+        "paragraphs": [
+          "A cropped photograph might show the paint, a wheel and part of the frame. The shop can use it to start a conversation. It cannot reliably identify the bike’s size. A small bike photographed close to the camera can fill the frame just as completely as a larger machine photographed from across a showroom.",
+          "Ask for the original page. If the link is gone, look for the manufacturer and full model designation on the product paperwork. With a used machine, ask which components have changed since the original sale. A photograph of a replacement seat or wheel can explain why the machine in front of the customer differs from a brochure.",
+          "The illustration on this page shows why scale can mislead. It represents two generic bikes. For measurements, a dealer needs the actual machine or the manufacturer’s figures for the quoted version."
+        ]
+      },
+      {
+        "heading": "An example of a dealer reply",
+        "paragraphs": [
+          "A short reply might read, “The article you sent covers two Sherco bikes. Our search also found a COWIN model with a similar name. Did you mean the Sherco XTREM 20 or the Sherco XTREM 24? If you have a link to the specific bike, please send it with your reply.”",
+          "The question leaves the original choice with the customer. It also prevents a sales assistant from transferring the youth description in the article to a different product. If the customer is actually asking about COWIN, start a fresh quotation with the correct listing and ask the dealer to confirm intended use and rider fit for that exact machine."
+        ]
+      },
+      {
+        "heading": "Keep the reference with the price",
+        "paragraphs": [
+          "An Australian launch story can help a reader identify a bike. It cannot confirm that a shop in another country has one in stock today. The buyer needs the seller’s location, the currency of the quote and the date the dealer checked availability. A copied price is difficult to interpret without those details. For example, a dealer may have a display unit on the floor but no boxed stock for dispatch. A promised delivery date needs a separate answer.",
+          "For a stock transfer between branches, keep the original product link beside the local stock code. The receiving branch can check the model on the carton against the quoted line before sending a collection notice. If the two names differ by a letter, reopen the enquiry while the customer’s original message is still easy to find.",
+          "Before sending the quote, ask a colleague to look up the bike using only the stock code. If that search opens a different listing, the shop has caught the error before it reaches the customer."
+        ]
+      }
+    ],
+    "productFit": "Check that the quotation names the COWIN XTREME 96V in full.",
+    "sourceName": "JUST BIKES",
+    "sourceUrl": "https://www.justbikes.com.au/news-and-reviews/sherco-s-new-xtrem-youth-electric-bikes-arrive/1108340",
+    "sourcePublishedAt": "2026-12-16",
+    "originalTitle": "Sherco’s new ‘XTREM’ youth electric bikes arrive",
+    "sourceFetchedAt": "2026-12-17",
+    "productSlugs": [
+      "cheerdmoto-performance-96v-electric-dirtbike-xtreme"
+    ]
+  },
+  {
     "slug": "electric-dirt-bike-road-review-wheel-spec",
     "date": "2026-12-16",
     "updatedAt": "2026-12-16",
