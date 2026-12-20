@@ -1,6 +1,103 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-dirt-bike-trademark-dealer-stock",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "title": "Can a dealer take orders on the strength of a trademark?",
+    "excerpt": "A trademark filing gives a dealer a name to watch. Buyers still need a confirmed model, a price for their market and a delivery date the seller can support.",
+    "hero": "/editorial/electric-dirt-bike-trademark-dealer-stock.webp",
+    "heroAlt": "Electric dirt bike on a workshop floor beside a closed wooden shipping crate",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-trademark-dealer-stock.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-trademark-dealer-stock.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-20"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "Bike Rider Magazine",
+        "title": "Yamaha YE-01 and YE-02 filings hint at more electric dirt bikes",
+        "url": "https://www.brm.co.nz/yamaha-trademarks-ye-01-and-ye-02-hints-at-a-wider-electric-off-road-range/",
+        "publishedDate": "2026-12-18",
+        "accessedDate": "2026-12-20",
+        "note": "Reporting on two Yamaha trademark applications."
+      }
+    ],
+    "keyTakeaways": [
+      "Check that the supplier has issued a local order code.",
+      "Distinguish an update date from a collection date."
+    ],
+    "body": [
+      {
+        "heading": "What Yamaha has shown",
+        "paragraphs": [
+          "On 18 December, Bike Rider Magazine reported that Yamaha had applied to register YE-01 and YE-02. Yamaha had shown the YE-01 Racing Concept. The report said the company had yet to confirm what YE-02 would be."
+        ]
+      },
+      {
+        "heading": "The question behind a request for a deposit",
+        "paragraphs": [
+          "An interested rider may ask a shop to put their name down for the next electric dirt bike. The rider might expect a place in a delivery queue. The shop might simply intend to send an email when it learns more.",
+          "The shop can say whether it is collecting expressions of interest or has an allocation from a supplier. Give the customer a date for the next update if there is no delivery date yet."
+        ]
+      },
+      {
+        "heading": "What a current listing establishes",
+        "paragraphs": [
+          "Our XCEED 72V electric dirt bike has a product page with a named model and a listed configuration. A buyer can use that page to start a specific enquiry. It still takes a stock check to confirm that a particular dealer can supply one by Friday.",
+          "The Yamaha filings and the COWIN listing concern separate manufacturers. We use them here to show how the information available to a buyer changes as a product moves from a name in the news to a bike on a sales floor."
+        ]
+      },
+      {
+        "heading": "What a rider means by “available”",
+        "paragraphs": [
+          "Ask three people at a dealership when a bike is available and you may get three dates. The sales assistant means the day the order system opens. The warehouse expects a crate next month. The workshop has a free slot to prepare the bike the following week. A rider who has booked a track day cares about the last of those dates.",
+          "An enquiry becomes easier to answer when the rider names the event and asks for the earliest confirmed collection day. If that day depends on transport or workshop availability, the dealer can say so while the rider still has time to change plans. A date attached to a trademark application tells the shop nothing about its workshop queue."
+        ]
+      },
+      {
+        "heading": "The demonstration bike in the showroom",
+        "paragraphs": [
+          "Consider a shop with a floor model and an empty stockroom. A visitor can sit on the bike, ask about the controls and see the finish close up. The shop might be holding that particular machine for demonstrations all season. A photograph taken in the shop would suggest immediate availability to someone scrolling past it online.",
+          "A useful caption gives the status of the bike in the photograph and the day the shop checked its sellable stock. If the only machine for sale is a demonstrator, the quotation should identify it as such. The customer can then ask about its use, condition and the terms the shop will offer for that particular unit.",
+          "A similar distinction applies to a motor show. A concept on a stand gives the public a chance to see what a development team is working on. A shop placing a customer order still needs a sales model and a supplier willing to accept that order."
+        ]
+      },
+      {
+        "heading": "How a model reaches a local price list",
+        "paragraphs": [
+          "A rider sees an overseas article and asks the local shop to match a price converted into local currency. Before discussing the amount, the shop needs to know which version the writer saw. The equipment offered with a machine can vary by market. A price that includes a charger and dealer preparation is hard to compare with a price for a crated bike alone.",
+          "Keep the original currency and date next to the reference price. Add the local seller’s price only when the seller can identify the bike, the items included and any delivery charge. If the supplier has yet to issue a local price, leave that space open. A converted figure can easily turn into a promise once someone forwards the worksheet."
+        ]
+      },
+      {
+        "heading": "A useful reply while a buyer waits",
+        "paragraphs": [
+          "A dealer following a new model could write, “We have your request for details. Our supplier has yet to give us a local order code or a delivery date. We will check again on Friday and let you know what has changed.” That answer tells the rider what the shop can actually do this week.",
+          "For a bike already listed for sale, make the next call specific. Ask the person holding the stock to confirm the exact unit and whether it has been reserved for another customer. If the machine is still in transit, ask when the workshop can inspect it after arrival.",
+          "A buyer can use the same question at every stage. What is the next date the seller can confirm, and what will happen on that date? Hearing “we will have an update on Friday” leaves the weekend open. Hearing “your bike will be ready for collection on Friday” lets the rider arrange transport."
+        ]
+      }
+    ],
+    "productFit": "Ask the dealer to check the XCEED 72V stock allocated to your order.",
+    "sourceName": "Bike Rider Magazine",
+    "sourceUrl": "https://www.brm.co.nz/yamaha-trademarks-ye-01-and-ye-02-hints-at-a-wider-electric-off-road-range/",
+    "sourcePublishedAt": "2026-12-18",
+    "originalTitle": "Yamaha YE-01 and YE-02 filings hint at more electric dirt bikes",
+    "sourceFetchedAt": "2026-12-20",
+    "productSlugs": [
+      "xceed-electric-dirt-bike"
+    ]
+  },
+  {
     "slug": "xtrem-xtreme-electric-dirt-bike-model-names",
     "date": "2026-12-17",
     "updatedAt": "2026-12-17",
