@@ -1,6 +1,104 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-motocross-rounds-dealer-support-cost",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "title": "Pricing dealer support for a travelling electric motocross series",
+    "excerpt": "A dealer pricing five weekends of trackside support needs the venue list. One travelling series can add hundreds of miles to the van bill.",
+    "hero": "/editorial/electric-motocross-rounds-dealer-support-cost.webp",
+    "heroAlt": "A full-size electric dirt bike beside a white service tent at an empty off-road circuit",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/electric-motocross-rounds-dealer-support-cost.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/electric-motocross-rounds-dealer-support-cost.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-21"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "Dirt Hub",
+        "title": "MEP announces 2027 MX Electric Youth British Championship, Revvi National Champs and Mallory Park race series dates",
+        "url": "https://www.dirthub.co.uk/mep-announces-2027-mx-electric-youth-british-championship-revvi-national-champs-and-mallory-park-race-series-dates/",
+        "publishedDate": "2026-12-19",
+        "accessedDate": "2026-12-21",
+        "note": "Two five-round series announced for 2027."
+      }
+    ],
+    "keyTakeaways": [
+      "Price the journeys from the parts depot.",
+      "Confirm where the mechanic can store spares."
+    ],
+    "body": [
+      {
+        "heading": "The 2027 calendar",
+        "paragraphs": [
+          "On 19 December, Dirt Hub reported that MEP and NORA Motorsport would launch a five-round MX Electric Youth British Championship at five venues in 2027. MEP also scheduled a separate five-round series at Mallory Park."
+        ]
+      },
+      {
+        "heading": "Count the journeys before pricing the service",
+        "paragraphs": [
+          "Start the mileage calculation at the depot that stores the parts. A regular meeting at one circuit might allow the club to keep a spares box there. A travelling series needs an agreement about who carries it home each time.",
+          "Even at one venue, a box can stay only if someone agrees to store it and give the mechanic access. A promise to support five weekends means little until the dealer and the club have settled those details."
+        ]
+      },
+      {
+        "heading": "Where the motorcycle specification belongs",
+        "paragraphs": [
+          "We use a separate adult off-road example for our XTREME 96V electric dirt bike. Its listing describes a performance model. The championship announcement provides no basis for recommending this motorcycle to young riders or claiming it qualifies for either series.",
+          "A dealer considering an adult demonstration programme can still use the two calendar formats to compare service costs. Start with the route and the staff needed for each date, then add the parts that belong to the specific demonstration bike."
+        ]
+      },
+      {
+        "heading": "The cost of coming back",
+        "paragraphs": [
+          "Take an independent shop that sends one van from its workshop and returns the same day. In a hypothetical fixed-venue season the round trip is 80 miles. Across five dates that makes 400 miles. For a travelling calendar, assume the five round trips are 40, 90, 120, 160 and 210 miles. The van covers 620 miles. The extra 220 miles belong in the service estimate before anyone counts the time spent at the circuit.",
+          "The distances are illustrative. A club with its own trailer may prefer to collect the parts from the dealer and carry them between meetings. In that case the customer has taken on some of the travel. The dealer still has to allow time to check the parts back in and replace anything the team used.",
+          "For a fair comparison, ask both suppliers to say where their quoted day starts. One might charge from the moment the van leaves the shop. The other might quote for time at the circuit and put the journey on a separate invoice."
+        ]
+      },
+      {
+        "heading": "Who holds the parts between meetings?",
+        "paragraphs": [
+          "Imagine a mechanic fitting the last spare brake lever on a Sunday afternoon. The useful record at that point has a part reference, the bike it went onto and the date by which another one is needed. A photo of the empty tray is a poor substitute once two versions of a lever are in circulation.",
+          "The workshop can keep a short issue sheet with the box. Give the club a copy when the van leaves. If the next event is at a different circuit, confirm the delivery address for the replacement while the previous meeting is still fresh in everyone's mind.",
+          "A separate trip to collect one unused lever can cost more than the part itself. Ask whether the shop can accept it at the next scheduled stop and what condition it needs to be in for a credit."
+        ]
+      },
+      {
+        "heading": "What does a cancelled date cost?",
+        "paragraphs": [
+          "Weather can change a weekend after the van has left. A customer who has paid for a season needs to know which costs carry over to a new date. Ask whether the travel already completed will be charged again if the replacement event moves to another venue.",
+          "The club can put one example to both dealers. The support van reaches the circuit, the event is postponed before the first session and the organisers offer a new date six weeks later. What appears on the first invoice, and what remains available on the new date?",
+          "That answer often makes it easier to compare offers than a headline price per round. It also gives the treasurer something concrete to tell the members before they approve the season budget."
+        ]
+      },
+      {
+        "heading": "The first email to the dealer",
+        "paragraphs": [
+          "Send the dealer a provisional list of venues with the dates the club actually wants covered. Mark the meetings where members can collect parts at the shop, those that need a delivery and those where a mechanic is expected to stay.",
+          "For an adult XTREME fleet, attach the exact model and the parts already held at the workshop. Ask for travel, attendance and replacement components to appear on separate lines. If the route changes, the dealer can then revise the travel line without pricing the entire fleet again."
+        ]
+      }
+    ],
+    "productFit": "For an adult XTREME demonstration, send the dealer the venue list.",
+    "sourceName": "Dirt Hub",
+    "sourceUrl": "https://www.dirthub.co.uk/mep-announces-2027-mx-electric-youth-british-championship-revvi-national-champs-and-mallory-park-race-series-dates/",
+    "sourcePublishedAt": "2026-12-19",
+    "originalTitle": "MEP announces 2027 MX Electric Youth British Championship, Revvi National Champs and Mallory Park race series dates",
+    "sourceFetchedAt": "2026-12-21",
+    "productSlugs": [
+      "cheerdmoto-performance-96v-electric-dirtbike-xtreme"
+    ]
+  },
+  {
     "slug": "electric-dirt-bike-trademark-dealer-stock",
     "date": "2026-12-20",
     "updatedAt": "2026-12-20",
