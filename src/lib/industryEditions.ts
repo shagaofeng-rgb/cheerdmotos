@@ -1,6 +1,105 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-dirt-bike-track-practice-booking",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "title": "Does an open motocross track accept an electric dirt bike?",
+    "excerpt": "An opening time is only one part of a practice booking. Check the circuit, session and motorcycle with the organiser before loading the van.",
+    "hero": "/editorial/electric-dirt-bike-track-practice-booking.webp",
+    "heroAlt": "An electric dirt bike on its stand at the closed gate of an outdoor motocross circuit",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-track-practice-booking.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-track-practice-booking.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-22"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "Euro MX Community",
+        "title": "Monday Radar: Vellahn and Langgöns start at 09:00; Lommel is closed",
+        "url": "https://euromxcommunity.com/news/monday-vellahn-langgoens-lommel-track-radar-21-december-2026/",
+        "publishedDate": "2026-12-21",
+        "accessedDate": "2026-12-22",
+        "note": "Dated opening and closure notices for three circuits."
+      }
+    ],
+    "keyTakeaways": [
+      "Confirm the venue and the specific session.",
+      "Keep the rating definition with every power figure."
+    ],
+    "body": [
+      {
+        "heading": "Practice listings for 21 December",
+        "paragraphs": [
+          "Euro MX Community reported 09:00 local practice starts at Vellahn and Langgöns for 21 December. Its Monday roundup also noted that Lommel listed all circuits as closed for the afternoon period shown on its calendar."
+        ]
+      },
+      {
+        "heading": "The session name missing from a screenshot",
+        "paragraphs": [
+          "A rider forwards a screenshot showing an opening time to two friends. One has an electric dirt bike and the other rides a petrol motorcycle. They plan to travel together. Only one has looked at the session description.",
+          "If that session has separate groups, a single opening time tells the riders very little about when they can ride together. They need the name of the specific circuit and the entry conditions for their chosen group."
+        ]
+      },
+      {
+        "heading": "What we would send with a booking request",
+        "paragraphs": [
+          "Our XCEED 72V electric dirt bike listing identifies the model and gives a peak power figure of 8,500 W. Include the word peak when copying that figure. An organiser asking for a different rating needs the corresponding documentation.",
+          "The European roundup gives no confirmation that any named circuit accepts this model. We would wait for a reply covering the particular bike and date before treating the session as booked."
+        ]
+      },
+      {
+        "heading": "The question hidden in the entry form",
+        "paragraphs": [
+          "Suppose the online form has a box labelled power in kW. The sales page gives the peak output in watts. A rider can convert 8,500 W to 8.5 kW, but that calculation only changes the units. It leaves the word peak exactly where it was.",
+          "Ask the person reviewing entries which figure the form requires and which document they accept. A dated reply can save the dealer a second round of paperwork. If the required figure is missing from the documents available for the motorcycle, leave the entry open until the supplier can check it.",
+          "A club secretary can make the same job easier by adding a short definition next to the box. The rider then knows which line to look for on the specification sheet before starting the application."
+        ]
+      },
+      {
+        "heading": "One van and two different sessions",
+        "paragraphs": [
+          "Two adults share a van for a weekend away. One has a place in a morning group and the other has a provisional place later in the day. If the morning group moves to another track, the driver has a choice to make. Can the first rider finish in time to load the bike and reach the second check-in?",
+          "A useful confirmation names the check-in time for each rider and the last time they can collect their bikes from the paddock. Those details let the driver plan the whole return trip, including the wait between the two groups.",
+          "Ask about the waiting list as well. If a cancelled place goes to a rider already on site, a telephone promise of a possible afternoon slot has limited value to someone facing a long drive."
+        ]
+      },
+      {
+        "heading": "What carries over to a second visit?",
+        "paragraphs": [
+          "A dealer may keep a copy of a venue’s reply for customers who ask about the same model. Date it and keep the question with the answer. Permission for a private demonstration on a weekday tells the next customer very little about an open practice day at the weekend.",
+          "For a repeat visit, send the previous booking reference and state what has changed. The date might be different, the club might be using a shorter loop or the rider may have moved to a different group. A specific question gives the organiser a chance to confirm exactly which part of the previous arrangement still applies.",
+          "A change of organiser deserves a fresh question even if the gate, paddock and track still look familiar. The club that hires the circuit for a day may set the entry list for that day. Check whose name appears on the receipt and who has the final say on entries."
+        ]
+      },
+      {
+        "heading": "Before paying for a demonstration",
+        "paragraphs": [
+          "Someone considering a purchase may be choosing between attending a dealer event and bringing a privately owned motorcycle. Ask whose bike the ticket covers. A dealer may have reserved time for a particular demonstration fleet, while customers bringing their own machines enter through a separate process.",
+          "There is a useful distinction between a place to watch a demonstration and a place to ride. If the booking email only says demonstration, ask the dealer to confirm who will be on the motorcycle. A spectator invitation may have exactly the same start time and meeting point as the invitation sent to a test rider.",
+          "We would put the venue’s written confirmation alongside the booking receipt. That leaves the rider with two useful records on arrival. One shows what was paid for. The other shows which motorcycle and session the organiser agreed to accept."
+        ]
+      }
+    ],
+    "productFit": "Send the XCEED 72V specification to the practice organiser.",
+    "sourceName": "Euro MX Community",
+    "sourceUrl": "https://euromxcommunity.com/news/monday-vellahn-langgoens-lommel-track-radar-21-december-2026/",
+    "sourcePublishedAt": "2026-12-21",
+    "originalTitle": "Monday Radar: Vellahn and Langgöns start at 09:00; Lommel is closed",
+    "sourceFetchedAt": "2026-12-22",
+    "productSlugs": [
+      "xceed-electric-dirt-bike"
+    ]
+  },
+  {
     "slug": "electric-motocross-rounds-dealer-support-cost",
     "date": "2026-12-21",
     "updatedAt": "2026-12-21",
