@@ -1,6 +1,97 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-start-or-electric-dirt-bike",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26",
+    "title": "Electric start or electric drive on a dirt bike?",
+    "excerpt": "An electric starter turns an engine over. An electric drive motor propels the bike. Check which job the battery does before comparing prices.",
+    "hero": "/editorial/electric-start-or-electric-dirt-bike.webp",
+    "heroAlt": "An electric dirt bike with an enclosed battery on a workshop stand",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/electric-start-or-electric-dirt-bike.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/electric-start-or-electric-dirt-bike.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-26"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "Racer X",
+        "title": "Ken Roczen Has an Electric Start on His PMG Suzuki RM-Z450 for 2027 Supercross",
+        "url": "https://racerxonline.com/2026/12/21/ken-roczen-has-an-electric-start-on-his-pmg-suzuki-rm-z450-for-2027-supercross",
+        "publishedDate": "2026-12-21",
+        "accessedDate": "2026-12-26",
+        "note": "Starter arrangements for the 2027 racing season."
+      }
+    ],
+    "keyTakeaways": [
+      "Ask what the battery powers.",
+      "Compare nominal energy and peak power separately."
+    ],
+    "body": [
+      {
+        "heading": "A starter on a race bike",
+        "paragraphs": [
+          "On December 21, Racer X reported that Ken Roczen’s Suzuki RM-Z450 would have electric start for the 2027 Supercross season. The report also discussed the equipment planned for Justin Barcia and Jason Anderson."
+        ]
+      },
+      {
+        "heading": "A push button tells only part of the story",
+        "paragraphs": [
+          "A customer sends a dealer a photo of a handlebar switch and asks for a bike like the one in a race report. The first question we would ask is what the rider wants to change. Is it the effort of starting the engine, or the way the bike delivers power to the rear wheel?",
+          "Someone who wants to restart a combustion engine after a stall may be looking for an electric starter. Someone who wants a bike driven by a traction motor needs a different set of specifications. The switch looks much the same in a photograph."
+        ]
+      },
+      {
+        "heading": "What the battery powers",
+        "paragraphs": [
+          "The XCEED 72V electric dirt bike uses a traction battery. Its product page lists a 72 V system, a 30 Ah battery configuration and 8,500 W of peak power. Those numbers belong to the electric drive system on this model.",
+          "Ask the seller to label each battery in a quotation by its job. A starter battery and a traction pack serve different purposes. A single line for a battery, even with a price beside it, leaves the buyer guessing what the quote covers."
+        ]
+      },
+      {
+        "heading": "One race report, several different bikes",
+        "paragraphs": [
+          "Racer X identified the riders as well as the race machines. It also reported that Jeremy Seewer and Cullin Park would be on machines without that starter arrangement. Even within the same team announcement, the answer could change with the rider.",
+          "That matters when a shopper sends a dealer a screenshot. It may show a race preparation choice made for one rider. The dealer needs the model year, the sales market and the specification of the bike being offered before putting the same feature on a retail order. A team photograph is a useful way to start a conversation about what a rider likes. Ask for the list of included parts separately."
+        ]
+      },
+      {
+        "heading": "Read the power rating in its own units",
+        "paragraphs": [
+          "A traction battery listing often puts volts next to amp-hours. Multiplying 72 volts by 30 amp-hours gives a nominal energy figure of 2,160 watt-hours, or 2.16 kilowatt-hours. This is a calculation using the listed values. It gives a buyer a way to compare how two catalogues express nominal energy.",
+          "How long will that energy last on a practice day? The 8,500-watt figure on the XCEED page is a peak rating. Dividing nominal battery energy by peak power would assume that the entire nominal amount is available and that power demand stays at the peak. Neither assumption describes a measured ride.",
+          "For a useful comparison, ask the dealer for a documented session with the same battery configuration. We would want to see the length of the riding periods, the breaks, the terrain and the indicated charge at the start and finish. A three-hour visit can include a long wait between two short runs. The time spent riding is the figure a second rider can use."
+        ]
+      },
+      {
+        "heading": "What the dealer should put in writing",
+        "paragraphs": [
+          "Consider a family asking two dealers to price a weekend setup. One quotation includes a bike with its standard traction pack. The second includes another pack for a second rider. If both quotations simply say battery included, the apparent difference in the bike prices is misleading.",
+          "One further question is worth asking at the parts counter. If a customer requests a replacement battery six months later, can the shop identify the pack from the original invoice? A description such as electric bike battery gives the parts clerk very little to work with. Ask for the pack reference linked to the ordered configuration and keep it with the bike’s serial number. That record also helps when the name of a model stays the same over several seasons.",
+          "Ask for a separate quantity and part reference for the supplied pack, the charger and any optional spare. Where a dealer offers more than one configuration, ask which one was used for the advertised performance figures. Keep the local warranty and service contact on the same order so the rider knows where to take questions after delivery.",
+          "The quickest way to clarify a request is often to describe the ride in plain language. A rider who wants to keep a familiar engine and restart it with a button can say exactly that. A rider shopping for electric propulsion can ask for the motor and traction battery details first. The dealer can then send the right specification sheet on the first reply."
+        ]
+      }
+    ],
+    "productFit": "Compare the XCEED drive specification with the use you have in mind.",
+    "sourceName": "Racer X",
+    "sourceUrl": "https://racerxonline.com/2026/12/21/ken-roczen-has-an-electric-start-on-his-pmg-suzuki-rm-z450-for-2027-supercross",
+    "sourcePublishedAt": "2026-12-21",
+    "originalTitle": "Ken Roczen Has an Electric Start on His PMG Suzuki RM-Z450 for 2027 Supercross",
+    "sourceFetchedAt": "2026-12-26",
+    "productSlugs": [
+      "xceed-electric-dirt-bike"
+    ]
+  },
+  {
     "slug": "electric-dirt-bike-track-practice-booking",
     "date": "2026-12-22",
     "updatedAt": "2026-12-22",
