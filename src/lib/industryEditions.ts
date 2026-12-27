@@ -1,6 +1,110 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-dirt-bike-demo-spare-parts",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "title": "What gets a demo dirt bike back on the calendar?",
+    "excerpt": "A spare wheel may be on the shelf while the demo bike sits idle. Check what comes with the wheel before you decide how many spare bikes to buy.",
+    "hero": "/editorial/electric-dirt-bike-demo-spare-parts.webp",
+    "heroAlt": "An electric dirt bike on a stand beside a spare wheel and toolbox at a dirt track",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-demo-spare-parts.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-demo-spare-parts.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-27"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "Racer X",
+        "title": "Racerhead #52: SX Preview Content and Merry Christmas! - Racer X",
+        "url": "https://racerxonline.com/2026/12/24/racerhead-52",
+        "publishedDate": "2026-12-24",
+        "accessedDate": "2026-12-27",
+        "note": "Second motorcycles in 2027 Triple Crown races."
+      }
+    ],
+    "keyTakeaways": [
+      "Check spare parts against the demonstrator’s serial number.",
+      "Allow time for the last component and workshop release."
+    ],
+    "body": [
+      {
+        "heading": "A change for Triple Crown races",
+        "paragraphs": [
+          "In its December 24 preview of the 2027 Supercross season, Racer X reported that riders would no longer be able to use a second motorcycle in Triple Crown races. That change concerns a specific race format. It says nothing about an electric bike’s eligibility."
+        ]
+      },
+      {
+        "heading": "A dealer has a different deadline",
+        "paragraphs": [
+          "Imagine a shop with one demo bike and appointments on Friday and Saturday. On Tuesday the technician takes it out of service and requests a replacement rear wheel assembly. The shop has a wheel in stock. Can the sales desk keep the appointments?",
+          "The stock description reads “rear wheel.” The technician needs to know which revision it fits and what the box contains. It could be a bare rim, a laced wheel or an assembly with some of the hardware already fitted."
+        ]
+      },
+      {
+        "heading": "Start with the bike on the stand",
+        "paragraphs": [
+          "For an XCEED 72V electric dirt bike enquiry, we would start with the unit identifier and the supplier’s parts drawing for that bike. Two bikes can share a voltage rating and still use different wheels.",
+          "Ask the supplier to mark exactly what ships under the quoted part number. That answer determines what the shop still has to source before the mechanic can schedule the work."
+        ]
+      },
+      {
+        "heading": "A Wednesday delivery can still miss Friday",
+        "paragraphs": [
+          "Suppose the distributor can ship the wheel today. The quotation says next-day delivery, so the sales team pencils in a Friday morning ride. The mechanic spots a separate line for a spacer. It is available only from a second warehouse, with dispatch on Thursday afternoon.",
+          "The wheel could arrive exactly as promised and the shop would still have an incomplete order. Even when the spacer arrives, the technician needs an opening in the workshop and time to complete the checks required before release.",
+          "Ask for a date against every outstanding line. For the customer, keep one appointment tentative until the workshop confirms the bike can return to service. A box at the front counter is a poor reason to tell someone to make a long drive."
+        ]
+      },
+      {
+        "heading": "Two bikes with the same name",
+        "paragraphs": [
+          "Dealers sometimes keep an older demonstrator after a new shipment arrives. A clerk sees the same model name on both units and orders one spare for the pair. The supplier’s parts list, however, may divide production at a particular serial number.",
+          "Send both identifiers in one enquiry and ask the supplier to confirm coverage for each. If the part number has changed, request the current replacement reference and any accompanying items. A new catalog number might represent a change to the package contents. The old photograph in the shop’s inventory file may still show the previous package.",
+          "These are questions for the supplier. The example makes no assumption that the XCEED wheel has changed between batches."
+        ]
+      },
+      {
+        "heading": "Price the lost bookings",
+        "paragraphs": [
+          "Suppose a shop takes six demo bookings a week. A part arrives three days late. Multiplying six by three sevenths gives a tidy average and tells the owner very little if all the rides were booked for Saturday.",
+          "Open the calendar for the period the bike was unavailable. Mark the customers who moved to another day, the ones who used a suitable alternative and those who cancelled altogether. A rescheduled booking still consumes a future slot. Check whether someone else wanted that time before counting it as a loss.",
+          "A shop with a quiet weekday schedule might keep a small stock of frequently requested parts and leave a service slot open on Friday. Another shop running two fully booked days every weekend might prefer to price a second demonstrator. Compare the carrying cost of that second bike with the value of bookings the shop could actually keep."
+        ]
+      },
+      {
+        "heading": "What the distributor can confirm before you order",
+        "paragraphs": [
+          "Give the model and unit identifiers, attach the drawing with the requested item circled and name the destination. Ask which components are included, which have to be ordered separately and when the last parcel can leave.",
+          "Ask when the stock reservation expires. A quotation issued on Tuesday may describe inventory that another dealer can buy while the shop waits for approval. Put a name next to the person who can approve the order and give them the reservation deadline."
+        ]
+      },
+      {
+        "heading": "After the bike returns",
+        "paragraphs": [
+          "Keep the actual delivery dates and the workshop release date on the same job record. At the next stock review, look for the interval that consumed most of the week. If the wheel arrived promptly and the shop spent two days identifying a spacer, a corrected parts record may do more for next month’s bookings than another wheel on the shelf."
+        ]
+      }
+    ],
+    "productFit": "Ask which parts package fits the XCEED in your shop.",
+    "sourceName": "Racer X",
+    "sourceUrl": "https://racerxonline.com/2026/12/24/racerhead-52",
+    "sourcePublishedAt": "2026-12-24",
+    "originalTitle": "Racerhead #52: SX Preview Content and Merry Christmas! - Racer X",
+    "sourceFetchedAt": "2026-12-27",
+    "productSlugs": [
+      "xceed-electric-dirt-bike"
+    ]
+  },
+  {
     "slug": "electric-start-or-electric-dirt-bike",
     "date": "2026-12-26",
     "updatedAt": "2026-12-26",
