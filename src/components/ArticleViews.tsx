@@ -110,6 +110,7 @@ export async function ArticleDetailView({article, basePath, type, activeSection}
           {article.body.map(({heading, paragraphs}, index) => index === 0
             ? <section key={index}><h3>{heading}</h3>{paragraphs.map((paragraph, i) => <p key={i}>{paragraph}</p>)}</section>
             : <details name="article-topic" key={index} open={activeSection === `topic-${index}` || undefined}><summary>{heading}</summary>{paragraphs.map((paragraph, i) => <p key={i}>{paragraph}</p>)}</details>)}
+          {article.slug === "electric-dirt-bike-demo-spare-parts" && <a style={{display:"inline-flex",alignItems:"center",justifyContent:"center",maxWidth:"100%",minHeight:44,margin:"14px 0",padding:"10px 16px",borderRadius:6,background:"#104866",color:"#fff",fontWeight:600,lineHeight:1.45,textAlign:"center",whiteSpace:"normal",textDecoration:"none"}} href={"/dealer-program?product=xceed-electric-dirt-bike#application"}>{"Start an XCEED dealer inquiry"}</a>}
         </div>}
         {mode === 'sources' && <div className="longcopy">
           <h2>Source &amp; context</h2><dl className="speclist">
