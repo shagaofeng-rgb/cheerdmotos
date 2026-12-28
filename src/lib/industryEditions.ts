@@ -1,6 +1,105 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-dirt-bike-peak-power-dealer-comparison",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "title": "Comparing peak power on a 72V and a 96V electric dirt bike",
+    "excerpt": "A rider walks in with a screenshot that says 2,500 W. Further down the same page it says 8,000 W. Which figure belongs beside the bike on your floor?",
+    "hero": "/editorial/electric-dirt-bike-peak-power-dealer-comparison.webp",
+    "heroAlt": "An electric off-road motorcycle on a workshop stand in a dealer showroom",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-peak-power-dealer-comparison.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-peak-power-dealer-comparison.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-28"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "Electrek",
+        "title": "Yozma launches IN 11 Pro e-dirt bike",
+        "url": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
+        "publishedDate": "2026-12-17",
+        "accessedDate": "2026-12-28",
+        "note": "Two power ratings for one electric motorcycle."
+      }
+    ],
+    "keyTakeaways": [
+      "Compare peak power with peak power.",
+      "Check the exact configuration of each demo bike."
+    ],
+    "body": [
+      {
+        "heading": "Two figures for one motor",
+        "paragraphs": [
+          "In a December 17 report on the Yozma IN 11 Pro, Electrek described a 2,500 W mid-drive motor with an 8,000 W peak. Copy the first figure into a column marked “peak” and you’ve understated the published peak by 5,500 W."
+        ]
+      },
+      {
+        "heading": "The two columns we’d keep",
+        "paragraphs": [
+          "Give motor power and peak power separate columns. Copy the supplier’s wording alongside each value. If a sheet simply says “motor power”, leave the continuous rating open until the supplier defines it.",
+          "COWIN lists 8,500 W peak for the XCEED 72V and 15,000 W peak for the XTREME 96V electric dirt bike. That puts them on the same line of the sheet. It still leaves the duration of the peak and the conditions of the test to be checked."
+        ]
+      },
+      {
+        "heading": "Which model earns the demo space?",
+        "paragraphs": [
+          "For a shop serving experienced off-road riders looking for a higher peak output, the XTREME is the one we’d put forward for a demonstration. If most enquiries concern the 72V platform, keep the XCEED in the comparison and ask what the customer actually wants to change.",
+          "There’s a useful question for anyone trading up. Where on the last ride did the bike fall short? A rider who wants a longer afternoon on the trails needs battery and duty information that a peak figure can’t supply."
+        ]
+      },
+      {
+        "heading": "What a test ride can settle",
+        "paragraphs": [
+          "Picture a shop with a short private demonstration loop. It has a section of loose ground and a steady climb. The customer usually rides on a much longer trail. Before the rider heads out, agree on what the loop can tell you. How the bike feels pulling away and how easy it is to place in a turn are both useful observations.",
+          "If the rider tries both bikes, record the settings used on each one. A change of setting between runs can easily become a story about the difference between two motors by the time the rider gets back to the counter.",
+          "On the order sheet, put the test bike’s code beside the quoted version. If the demonstrator has a different controller or battery option, circle it. The customer should be able to pick out the bike they rode when the written quotation arrives.",
+          "Leave a space for the rider’s own words. “I wanted a smoother start” gives the salesperson a specific point to follow up. A tick beside “more power” could mean almost anything."
+        ]
+      },
+      {
+        "heading": "Keep the battery question on a different line",
+        "paragraphs": [
+          "The XCEED listing gives a 72V system and a 30Ah battery. Multiplying those two nominal figures gives 2,160 Wh, or 2.16 kWh. That’s a way to describe nominal energy. The usable amount depends on the pack and its controls.",
+          "A customer comparing 72V with 96V may assume the second bike will run longer. You still need the capacity of the battery supplied with that particular configuration. Then you need an idea of the load, pace and ground the rider has in mind.",
+          "For the showroom, keep the charger and battery references beside each bike’s order code. If a customer already owns a spare pack, have its compatibility confirmed for the exact model before counting it towards a second session."
+        ]
+      },
+      {
+        "heading": "How many bikes to put in the first order",
+        "paragraphs": [
+          "Suppose six customers have asked about an electric dirt bike this month. Two want to compare peak output for off-road riding. The other four have asked about time on the bike between charges. A single total of six enquiries hides the difference between those conversations.",
+          "A shop might arrange an XTREME demonstration for the first two riders and ask the others to bring a description of their usual outing. If those four rides vary from a short practice session to a full day away, the dealer has more homework before choosing stock.",
+          "Keep demo units separate from customer orders on the price request. A bike intended to stay at the shop may need a different set of accessories from one a rider will collect in a crate."
+        ]
+      },
+      {
+        "heading": "Getting comparable prices",
+        "paragraphs": [
+          "On the dealer form, select the model you want quoted first and name the second one in your message. Give us the selling territory, the type of riding your customers do and an estimated quantity for each bike.",
+          "Ask COWIN to confirm the battery, charger and power figures for each proposed build. If your customer needs a sustained output figure, say so explicitly. That lets you see which entries are supported by the supplier’s information and which questions still need a test."
+        ]
+      }
+    ],
+    "productFit": "Compare the XTREME with the second demo model on the same rating basis.",
+    "sourceName": "Electrek",
+    "sourceUrl": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
+    "sourcePublishedAt": "2026-12-17",
+    "originalTitle": "Yozma launches IN 11 Pro e-dirt bike",
+    "sourceFetchedAt": "2026-12-28",
+    "productSlugs": [
+      "cheerdmoto-performance-96v-electric-dirtbike-xtreme"
+    ]
+  },
+  {
     "slug": "electric-dirt-bike-demo-spare-parts",
     "date": "2026-12-27",
     "updatedAt": "2026-12-27",
