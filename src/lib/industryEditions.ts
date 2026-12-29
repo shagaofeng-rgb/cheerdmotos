@@ -1,6 +1,105 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-dirt-bike-seat-height-dealer-demo",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "title": "Which electric dirt bike fits the rider in your showroom?",
+    "excerpt": "Two riders of the same height can sit on the same bike and come away with quite different opinions. One has room to move. The other is already looking for a lower seat.",
+    "hero": "/editorial/electric-dirt-bike-seat-height-dealer-demo.webp",
+    "heroAlt": "Two electric off-road motorcycles with different saddle heights on showroom stands",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-seat-height-dealer-demo.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-seat-height-dealer-demo.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-29"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "VORO MOTORS",
+        "title": "Best Electric Dirt Bikes for 2027: Picks by Rider - VORO MOTORS",
+        "url": "https://www.voromotors.com/blogs/news/best-electric-dirt-bikes-2027",
+        "publishedDate": "2026-12-28",
+        "accessedDate": "2026-12-29",
+        "note": "Separate measurements in a dealer comparison table."
+      }
+    ],
+    "keyTakeaways": [
+      "Request the seat height and weight of the exact build.",
+      "Ask which bike the rider already knows."
+    ],
+    "body": [
+      {
+        "heading": "A comparison by rider",
+        "paragraphs": [
+          "VORO MOTORS published a retail guide on December 28 comparing electric dirt bikes by rider. Its table gives seat height, bike weight and rider limit separate columns. That’s a useful starting point for a dealer deciding which sample to bring in."
+        ]
+      },
+      {
+        "heading": "A measurement worth asking for",
+        "paragraphs": [
+          "Our XCEED 72V electric dirt bike is a 72V trail model with a 30Ah battery. That tells us which battery platform to quote. It leaves the rider’s fit wide open. Ask us for the seat height and ready-to-ride weight of the build on your quotation.",
+          "A narrow saddle and a wide one can leave the same rider with a different reach to the ground. Keep the height figure on the card and make room for a seated check at the shop."
+        ]
+      },
+      {
+        "heading": "Bring a familiar bike into the conversation",
+        "paragraphs": [
+          "Ask what the customer rides now. Where does it feel too tall or cramped? Write down the model and any changes to the seat. A rider who likes the current riding position has given you a useful reference.",
+          "If several people share the bike, record each rider’s requirements. The tallest person in the family may be the least concerned about reach."
+        ]
+      },
+      {
+        "heading": "Read the label on the weight figure",
+        "paragraphs": [
+          "Suppose a supplier quotes a bike weight and sends a separate packing sheet. The second sheet gives a higher figure. Before changing your display card, check whether one includes a crate and packing material. Keep the packed figure with your freight enquiry.",
+          "The question for a rider loading the bike into a van is what they will actually move. Does the vehicle weight include the battery? Is it measured with the same equipment the shop will supply? Put the answer next to the number, even if it takes another line on the card.",
+          "Keep maximum rider load in a separate field. Ask the supplier what counts towards it. If a customer plans to ride with a pack, allow for that conversation before narrowing the shortlist."
+        ]
+      },
+      {
+        "heading": "A five-minute check at the counter",
+        "paragraphs": [
+          "Picture a customer arriving in trainers. They usually ride in a pair of stiff boots. A sensible follow-up is to invite them back with the boots before settling on a size. The reach to the controls and the way the rider places a foot can feel different in riding gear.",
+          "Use the same display setup for each comparison. A bike raised on a service stand can give a misleading first impression of its height. Have a member of staff prepare the stationary bike for a supported fit check in line with the shop’s usual procedure.",
+          "Record the result in the customer’s words. A comment about reaching the bars points the salesperson towards a different question from a comment about the height of the saddle. Keep both notes with the model code."
+        ]
+      },
+      {
+        "heading": "Which sample deserves floor space?",
+        "paragraphs": [
+          "Imagine that four shoppers came in asking about the 72V XCEED. Three already ride off road and can name a bike they find comfortable. The fourth is buying a first electric dirt bike and has no reference at all.",
+          "For those three experienced riders, the shop can compare the requested measurements with the proposed XCEED configuration before ordering a sample. If the figures are close enough to justify a physical check, one demonstrator gives the dealer a way to follow up with all three.",
+          "Give the sample its own record. A photo of the bike from the side, the build reference and the date you checked it are often enough to prevent a mix-up later. If the next shipment has a different seat or wheel option, compare those details before offering a returning rider the same fit.",
+          "The fourth customer may need a different size. Leave that sale open until you can establish the fit and intended use. Counting it as another order for the same bike could leave the wrong model on the floor."
+        ]
+      },
+      {
+        "heading": "What to put on the dealer application",
+        "paragraphs": [
+          "Choose XCEED 72V and enter the intended market and estimated quantity. In the business description, tell us which bikes your customers ride now and which dimensions you need for a comparison. Include the units your shop uses so the numbers can go straight onto the display sheet.",
+          "Ask COWIN to list the proposed sample configuration, saddle height, ready-to-ride weight and rider limit together. If a figure is still awaiting confirmation, keep it off the customer’s order form. Request a separate price for the first stock order once the sample has been assessed."
+        ]
+      }
+    ],
+    "productFit": "Check the XCEED 72V fit with a sample before committing to a batch.",
+    "sourceName": "VORO MOTORS",
+    "sourceUrl": "https://www.voromotors.com/blogs/news/best-electric-dirt-bikes-2027",
+    "sourcePublishedAt": "2026-12-28",
+    "originalTitle": "Best Electric Dirt Bikes for 2027: Picks by Rider - VORO MOTORS",
+    "sourceFetchedAt": "2026-12-29",
+    "productSlugs": [
+      "xceed-electric-dirt-bike"
+    ]
+  },
+  {
     "slug": "electric-dirt-bike-peak-power-dealer-comparison",
     "date": "2026-12-28",
     "updatedAt": "2026-12-28",
