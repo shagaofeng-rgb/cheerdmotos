@@ -1,6 +1,104 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "electric-dirt-bike-dealer-demo-venue",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "title": "Where will your customer ride an XCEED electric dirt bike?",
+    "excerpt": "Two customers want a bike for the same track. One has a van. The other plans to ride there from home. A dealer needs to know which is which.",
+    "hero": "/editorial/electric-dirt-bike-dealer-demo-venue.webp",
+    "heroAlt": "A parked electric dirt bike at a gated off-road track with a van in the background",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-dealer-demo-venue.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/electric-dirt-bike-dealer-demo-venue.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-30"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "Northumberland County Council",
+        "title": "Don't let Christmas turn into a crushing disappointment, parents urged",
+        "url": "https://www.northumberland.gov.uk/news/dont-let-christmas-turn-crushing-disappointment-parents-urged",
+        "publishedDate": "2026-12-18",
+        "accessedDate": "2026-12-30",
+        "note": "The council warning about purchase and use."
+      }
+    ],
+    "keyTakeaways": [
+      "Confirm where the rider has permission to ride.",
+      "Check how the bike will get to the venue."
+    ],
+    "body": [
+      {
+        "heading": "A warning from Northumberland",
+        "paragraphs": [
+          "On 18 December, Northumberland County Council published a warning from Northumbria Police and partners about buying electric motorcycles as presents. Being able to buy a model in a shop tells the customer very little about where they can use it."
+        ]
+      },
+      {
+        "heading": "Start with the trip to the gate",
+        "paragraphs": [
+          "For a dealer serving adult off-road riders, we’d consider an XCEED 72V electric dirt bike as a demonstration bike for a venue that expressly accepts it. The catalogue lists a 30 Ah battery and 8,500 W peak power. Those are useful details for a venue enquiry. They do not establish permission to ride on a public road.",
+          "Ask how the rider and bike will arrive. If the proposed journey includes a stretch of public road, hold the sale until the exact vehicle, rider requirements and intended use have been checked with the relevant authority."
+        ]
+      },
+      {
+        "heading": "What counts as demand for the first order?",
+        "paragraphs": [
+          "Keep enquiries from riders who already have permission to use a suitable venue in a separate column. Find out whether they want to try the bike at an organised session or see it in the shop. That split can change where you put the first sample.",
+          "Put a date against each confirmed venue enquiry. If several riders refer to the same weekend, check the session capacity before treating them as separate opportunities to supply bikes."
+        ]
+      },
+      {
+        "heading": "A sample booking that tells you something",
+        "paragraphs": [
+          "Imagine a shop has twelve names on a weekend test list. Four people want a vehicle for the trip to work. Three have yet to find somewhere they can ride. The other five are members of a club that already runs sessions for electric motorcycles.",
+          "The useful call is to the club. Give the organiser the proposed model and ask what details they need before they can accept a booking. A club may want the exact version, photographs of the bike or information about its controls. Ask what the organiser expects the dealer to provide on the day.",
+          "If the venue can accommodate those five adults in separate slots, a single demonstration unit may be enough to test interest. The four commuters belong on a different enquiry list. The other three may come back once they can name a suitable venue. There is little reason to buy twelve bikes on the strength of those names."
+        ]
+      },
+      {
+        "heading": "Which power figure is on the entry form?",
+        "paragraphs": [
+          "A track may ask for rated power while a catalogue leads with peak power. Copy the wording from the entry form into the request for technical information. Leave a field open if you only have a figure for a different measurement.",
+          "It also helps to ask the organiser how they handle different versions of the same model. If the proposed sample and the batch you intend to sell have different equipment, get the second specification reviewed before taking bookings for it. A comment about one sample needn’t apply to another build."
+        ]
+      },
+      {
+        "heading": "What goes home with the rider",
+        "paragraphs": [
+          "Someone planning to carry the bike in a van may have a simpler question than the one on your sales sheet. Will it fit through the back doors? Get the clear opening and usable floor length, allowing for anything else that travels in the van.",
+          "Compare those figures with the assembled bike dimensions. A shipping carton measurement is useful for freight, but the rider is unlikely to pack the bike back into its crate after a session. If you need to check the load, ask for the weight in the configuration being transported.",
+          "A customer who has to borrow a van for every outing may prefer another club session before buying. Recording that reason lets a shop judge whether more demonstration dates would help or whether transport is the real obstacle."
+        ]
+      },
+      {
+        "heading": "After the first weekend",
+        "paragraphs": [
+          "Keep a short note against each booking. Did the rider attend, ask for a written price, request another session or place an order? Record the version they tried. A shared bike can generate several conversations with one household and still represent a single potential sale.",
+          "Review the gaps as well. If most of the unanswered questions concern venue acceptance, resolve those with the organiser before adding another size or colour to the display. If confirmed riders are waiting for a turn, the waiting list gives you a concrete reason to discuss a second demonstration unit.",
+          "For a dealer application, choose XCEED 72V and tell us your market, the venue’s questions and the number of adult customers interested in a demonstration. Ask for the specification of the proposed sample before discussing a larger order."
+        ]
+      }
+    ],
+    "productFit": "Check the XCEED 72V specifications against the venue’s entry conditions.",
+    "sourceName": "Northumberland County Council",
+    "sourceUrl": "https://www.northumberland.gov.uk/news/dont-let-christmas-turn-crushing-disappointment-parents-urged",
+    "sourcePublishedAt": "2026-12-18",
+    "originalTitle": "Don't let Christmas turn into a crushing disappointment, parents urged",
+    "sourceFetchedAt": "2026-12-30",
+    "productSlugs": [
+      "xceed-electric-dirt-bike"
+    ]
+  },
+  {
     "slug": "electric-dirt-bike-seat-height-dealer-demo",
     "date": "2026-12-29",
     "updatedAt": "2026-12-29",
