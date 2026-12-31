@@ -1,6 +1,98 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "xceed-electric-dirt-bike-low-speed-demo",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "title": "An XCEED dealer demo for riders who ask about throttle feel",
+    "excerpt": "A rider who’s been watching SuperEnduro asks how gently the XCEED picks up from a standstill. What would you let them try at the dealership?",
+    "hero": "/editorial/xceed-electric-dirt-bike-low-speed-demo.webp",
+    "heroAlt": "Black electric trail bike on a paddock stand with a helmet and a practice cone nearby",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/xceed-electric-dirt-bike-low-speed-demo.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/xceed-electric-dirt-bike-low-speed-demo.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2026-12-31"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "Stark Future via Dirt Hub",
+        "title": "Toby Martyn back with Stark Future for 2026/2027 SuperEnduro World Championship",
+        "url": "https://www.dirthub.co.uk/toby-martyn-back-with-stark-future-for-2026-2027-superenduro-world-championship/",
+        "publishedDate": "2026-12-02",
+        "accessedDate": "2026-12-31",
+        "note": "The team announcement distinguishes the race platform."
+      }
+    ],
+    "keyTakeaways": [
+      "Distinguish initial pickup from corner exit response.",
+      "Confirm the configuration before taking orders."
+    ],
+    "body": [
+      {
+        "heading": "The race team announcement",
+        "paragraphs": [
+          "On 2 December 2026 Dirt Hub carried Stark Future’s team announcement for the 2026/27 SuperEnduro season. It named Eddie Karlsson and Toby Martyn for the Prestige class on the VARG EX. The team’s account of riding between obstacles puts the timing of power delivery at the centre of the discussion."
+        ]
+      },
+      {
+        "heading": "A question for the sales floor",
+        "paragraphs": [
+          "That team was describing its own race bike. For a customer considering the XCEED 72V electric dirt bike for trail use, we’d start by asking where the hesitation comes in. Do they want a smooth initial response when setting off, or a predictable response when they roll the throttle back on after a bend?",
+          "The distinction changes the demo. A short straight from a standing start tells the rider something about the first question. It tells them very little about the second."
+        ]
+      },
+      {
+        "heading": "What the figures can tell you",
+        "paragraphs": [
+          "The XCEED listing gives 8,500 W peak power and a 30 Ah battery on a 72 V system. Those figures identify the configuration for an enquiry. None describes the first few degrees of throttle travel or confirms that a particular setting can be changed.",
+          "A dealer who has a suitable supervised test area could start with one standard demonstrator for experienced adult trail riders. Keep the original configuration on the order so that a customer can buy the same version they tried."
+        ]
+      },
+      {
+        "heading": "Ask what they ride now",
+        "paragraphs": [
+          "An experienced rider coming from a petrol bike may be thinking about the moment the clutch takes up. Someone who already owns an electric bike might be picturing a particular setting on their current machine. Both might use the word “soft”. Ask what they want to keep from the bike they know, and what they would change.",
+          "Write that answer down before the demonstration. A note such as “I want to add a little drive halfway through a slow bend” gives the person supervising the session a clear request. It also gives the sales rep something specific to ask about afterwards.",
+          "If the request depends on a feature such as a user-selectable throttle map, put the demonstration on hold until you know whether that feature is available on the unit you can supply. A feature seen in a race video can easily find its way onto a customer’s wish list. It needs its own line on the specification request."
+        ]
+      },
+      {
+        "heading": "Keep the comparison simple",
+        "paragraphs": [
+          "Let the venue and its qualified staff decide what the rider can try in the available space. There is no need to recreate a race obstacle to answer a question about everyday response. If the site only allows straight runs, make that clear at booking. A rider interested in corner exits may prefer a different session.",
+          "After the ride, ask which part felt different from their own bike. A comment about the first touch of the throttle belongs in a different part of the record from a comment about reaching the lever or standing comfortably on the pegs. A change in the rider’s position can colour the way they describe the whole bike.",
+          "Keep the stock reference with those notes. A dealer can have a display unit and a later shipment in the same colour. Before taking an order that depends on a particular response, check whether the controller and supplied configuration match the demonstrator."
+        ]
+      },
+      {
+        "heading": "How many units belong on the opening order?",
+        "paragraphs": [
+          "Imagine eight enquiries after a race weekend. Three riders want a specific adjustment that the shop has yet to confirm. Two ask about competition eligibility. The remaining three want a supervised ride on a standard trail bike. Only those last three have asked for the demonstration the shop can currently offer.",
+          "One bike could cover the three appointments if the venue, supervision and turnaround time allow. Booking a second demonstrator would do nothing for the first five enquiries. The parts desk needs a written configuration answer for one group, and the organiser needs to clarify the entry requirements for the other.",
+          "Track the outcome of each appointment separately. A rider who wants a second run on a different surface is still evaluating the bike. Reserve a stock unit only when the customer has settled on the configuration and placed an order.",
+          "For a first dealer enquiry, select XCEED 72V and enter the quantity you actually want priced. Include your market, the type of riding your customers do and the configuration questions holding up a sale. If you want to compare the price of one demonstrator with an opening stock order, identify the two quantities separately so you can see what each would cost."
+        ]
+      }
+    ],
+    "productFit": "Confirm the supplied XCEED configuration and available controls.",
+    "sourceName": "Stark Future via Dirt Hub",
+    "sourceUrl": "https://www.dirthub.co.uk/toby-martyn-back-with-stark-future-for-2026-2027-superenduro-world-championship/",
+    "sourcePublishedAt": "2026-12-02",
+    "originalTitle": "Toby Martyn back with Stark Future for 2026/2027 SuperEnduro World Championship",
+    "sourceFetchedAt": "2026-12-31",
+    "productSlugs": [
+      "xceed-electric-dirt-bike"
+    ]
+  },
+  {
     "slug": "electric-dirt-bike-dealer-demo-venue",
     "date": "2026-12-30",
     "updatedAt": "2026-12-30",
