@@ -120,11 +120,11 @@ export function newsAutomationConfigStatus() {
   const feeds = configuredFeeds();
   const store = durableStoreStatus();
   const persistentForRuntime = store.configured || store.provider === 'local_file';
-  const enabled = process.env.NEWS_AUTOMATION_ENABLED !== 'false';
+  const enabled = false;
   return {
     enabled,
     ready: enabled && persistentForRuntime && feeds.length > 0,
-    autoPublish: process.env.NEWS_AUTO_PUBLISH !== 'false',
+    autoPublish: false,
     feedCount: feeds.length,
     feedSource: process.env.NEWS_RSS_FEEDS ? 'environment' : 'trusted_defaults',
     allowedDomains: [...configuredAllowedDomains(feeds)].sort(),
@@ -453,6 +453,7 @@ export async function publishDailyAutomatedNews(options: PublishOptions = {}) {
   const target = Math.max(1, Math.min(numberEnv('NEWS_DAILY_TARGET', 1, 1, 12), Number(options.target || 1)));
   const trigger = options.trigger || 'cron';
   const config = newsAutomationConfigStatus();
+  if (!config.enabled) throw new Error('news_automation_disabled');
   const feeds = configuredFeeds();
   const baseRun = {id: runId, trigger, target, startedAt, test: false} as const;
 
