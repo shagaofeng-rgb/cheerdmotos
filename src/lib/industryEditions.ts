@@ -1,6 +1,103 @@
 import type {NewsArticle} from './news';
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "xceed-72v-dealer-spare-battery-quote",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02",
+    "title": "Should an XCEED dealer order a spare battery with the demo bike?",
+    "excerpt": "A second pack only helps a busy demo day if the shop can change it between bookings. Check access, part numbers and turnaround time first.",
+    "hero": "/editorial/xceed-72v-dealer-spare-battery-quote.webp",
+    "heroAlt": "Electric dirt bike on a service stand with a clear view of the battery enclosure",
+    "imageCredit": {
+      "publisher": "COWIN",
+      "sourceUrl": "https://www.cheerdmotos.com/editorial/xceed-72v-dealer-spare-battery-quote.webp",
+      "imageUrl": "https://www.cheerdmotos.com/editorial/xceed-72v-dealer-spare-battery-quote.webp",
+      "note": "AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.",
+      "accessedDate": "2027-01-02"
+    },
+    "tags": [
+      "Electric Dirt Bike",
+      "Dealer support"
+    ],
+    "category": "Electric Dirt Bikes",
+    "readTime": "4 min read",
+    "sources": [
+      {
+        "name": "Australian Motorcycle News",
+        "title": "Ontra patents 950Nm Electric Dirt Bike - Australian Motorcycle News",
+        "url": "https://amcn.com.au/editorial/ontra-patents-950nm-electric-dirt-bike/",
+        "publishedDate": "2026-12-21",
+        "accessedDate": "2027-01-02",
+        "note": "The report describes an Ontra design with a top-removable battery."
+      }
+    ],
+    "keyTakeaways": [
+      "Identify the supplied pack and charger.",
+      "Count bookings a spare could save."
+    ],
+    "body": [
+      {
+        "heading": "A battery in a patent drawing",
+        "paragraphs": [
+          "Australian Motorcycle News reported on December 21, 2026, that an Ontra patent application showed a battery designed to come out through the top of an electric dirt bike. The drawings describe a proposed design. They say nothing about battery access on the bike sitting in your showroom."
+        ]
+      },
+      {
+        "heading": "Is the listed pack a trackside spare?",
+        "paragraphs": [
+          "For a shop planning trail demos, we’d put one XCEED 72V on the first quote. The listed setup pairs a 72V system with a Samsung 30Ah battery. That gives your parts manager a starting point for identifying the pack that comes with the bike.",
+          "It leaves a fairly expensive question open. Can the staff at your riding venue change that pack between rides under the service instructions for the supplied version? We’d leave a spare off the order until the answer is clear."
+        ]
+      },
+      {
+        "heading": "Put the second booking on the calendar",
+        "paragraphs": [
+          "Say the morning ride comes back at 10:40 and the next customer is booked at 11. You have twenty minutes for the entire handover. Check-in, the bike inspection and rider setup all take a bite out of it.",
+          "If the dealer has to bring the bike back to the workshop for battery service, a boxed spare at the track won’t get that second rider away at eleven. Space the bookings around the supported turnaround instead."
+        ]
+      },
+      {
+        "heading": "Ask for the parts drawing, then open the box",
+        "paragraphs": [
+          "When the sample arrives, have the person who orders parts match the bike’s identification to the battery drawing and the packing list. A picture of a battery that looks about right is easy to find. A reference that ties the pack to this version of the bike is much more useful on a Friday afternoon when someone needs a replacement.",
+          "Ask which items ship on the replacement pack. A cover, latch or mounting piece shown on the complete bike may stay with the bike when a replacement is supplied. If a piece has to move from one pack to the other, your original idea of keeping two complete units ready to go may need another line on the quote.",
+          "Check the charger reference at the same time. With two bikes on the floor, give each charger a place on the shelf against the corresponding stock number. Get compatibility confirmed for the actual parts before counting one charger as a spare for both."
+        ]
+      },
+      {
+        "heading": "What happened on the busiest Saturday?",
+        "paragraphs": [
+          "Use the first demo bike to settle the question. Have the desk record when each rider left, when the bike came back and when the next rider could take it out. In a separate column, put the reason for any delay. A customer arriving late tells you very little about battery capacity.",
+          "Include the kind of riding on the sheet. A rider who stops to talk through lines with a coach can spend forty minutes at the course and relatively little time on the throttle. Another rider can use the same slot for a string of climbs. The next person at the counter deserves an estimate based on the sessions you actually run.",
+          "Look at the missed rides at the end of the day. Which of them could a second, fully charged pack have saved? Cross off the ones that fell through because the instructor was busy or the bike needed another check. You’ve now got a much smaller number to weigh against the price of a spare."
+        ]
+      },
+      {
+        "heading": "An example from the order desk",
+        "paragraphs": [
+          "Imagine you lose three bookings over a weekend. One rider turns up after closing, another needs a different size bike and the third leaves while the demo bike is charging. The maximum possible gain from a spare that weekend is one ride, and only if a change is permitted and fits the slot.",
+          "A store selling mostly to private trail riders may still want a replacement pack in its parts inventory. That’s a different purchase. Ask how the replacement is identified, what the current lead time is for your market and how a warranty claim would be assessed. Put those answers alongside your service plan."
+        ]
+      },
+      {
+        "heading": "One request for the dealer desk",
+        "paragraphs": [
+          "Tell us where you sell, how many demo bikes you want and how closely the rides are booked. On the dealer application, identify the XCEED 72V and ask for the supplied battery and charger references, the approved service procedure and a separate price for a compatible spare if available.",
+          "Keep the bike on the first line of the order. Release the second line when you know who can carry out the change and which bookings it would save."
+        ]
+      }
+    ],
+    "productFit": "Confirm the supplied XCEED configuration and battery service requirements.",
+    "sourceName": "Australian Motorcycle News",
+    "sourceUrl": "https://amcn.com.au/editorial/ontra-patents-950nm-electric-dirt-bike/",
+    "sourcePublishedAt": "2026-12-21",
+    "originalTitle": "Ontra patents 950Nm Electric Dirt Bike - Australian Motorcycle News",
+    "sourceFetchedAt": "2027-01-02",
+    "productSlugs": [
+      "xceed-electric-dirt-bike"
+    ]
+  },
+  {
     "slug": "xceed-electric-dirt-bike-low-speed-demo",
     "date": "2026-12-31",
     "updatedAt": "2026-12-31",
